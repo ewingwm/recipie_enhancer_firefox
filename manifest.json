@@ -1,0 +1,41 @@
+{
+  "manifest_version": 2,
+  "name": "Enhanced Recipies",
+  "description": "Lets you skip all of the slop at the beginning of recipies and get right to the content.",
+  "version": "0.0.1",
+  "icons": {
+    "64": "icons/icon.png"
+  },
+  "background": {
+    "scripts": [
+      "background_script.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.mozilla.org/*"
+      ],
+      "js": [
+        "content_script.js"
+      ]
+    }
+  ],
+  "browser_action": {
+    "default_icon": {
+      "64": "icons/icon.png"
+    },
+    "default_popup": "browserAction/index.html",
+    "default_title": "Enhanced Recipies"
+  },
+  "page_action": {
+    "default_icon": {
+      "64": "icons/icon.png"
+    },
+    "default_popup": "pageAction/index.html",
+    "default_title": "Enhanced Recipies"
+  },
+  "options_ui": {
+    "page": "options/index.html"
+  }
+}
